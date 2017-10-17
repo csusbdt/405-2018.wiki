@@ -11,9 +11,6 @@ Add email confirmation for new accounts.
 | Deadline |         Activity        | Points | Notes |
 |----------|-------------------------|--------|-------|
 | Jan 11   | [[Course Overview]]     | 0      |       |
-| Jan 12   | [[Git Setup]]           | 10     |       |
-| Jan 13   | [[Git Tutorial]]        | 10     |       |
-| Jan 14   | [[Clone Remote Repo]]   | 0      |       |
 | Jan 16   | [[Hello]]               | 50     |       |
 | Jan 18   | [[Code]]                | 125    |       |
 | Jan 21   | [[Assert]]              | 50     |       |
