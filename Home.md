@@ -18,7 +18,7 @@ Add email confirmation for new accounts.
 | Jan 27   | [[Scope]]               | 80     |       |
 | Jan 30   | [[Callbacks]]           | 80     |       |
 | Feb  3   | [[Events]]              | 80     |       |
-| Feb  6   | [[Buffers]]             | 50     |       |
+| Feb  6   | ~~~[[Buffers]]~~~             | 50     |       |
 | Feb  9   | [[File]]                | 80     |       |
 | Feb 12   | [[Ajax]]                | 80     |       |
 | Feb 15   | [[JSON]]                | 80     |       |
