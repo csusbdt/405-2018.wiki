@@ -23,7 +23,7 @@ Add email confirmation for new accounts.
 | Feb 12   | [[Ajax]]                | 80     |       |
 | Feb 15   | [[JSON]]                | 80     |       |
 | Feb 17   | [[Curl]]                | 20     |       |
-| Feb 21   | [[Caching]]             | 80     |       |
+| <s>Feb 21</s>   | <s>[[Caching]]</s>             | 80     |       |
 | Feb 24   | [[Static]]              |  80    |       |
 | Mar  2   | [[SQL]]                 | 100    |       |
 | Mar  6   | [[Read]]                |  60    |       |
