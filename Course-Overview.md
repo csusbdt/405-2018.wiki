@@ -47,6 +47,8 @@ simplify the design of applications with potential concurrency issues.
 
 ## How to submit work
 
+ADJUST HERE
+
 In general, each assignment in the course will correspond to a folder in your git repository.
 You submit work by pushing this assignment folder into your remote Git repository
 and then sending me an email to let me know you are submitting the assignment.
@@ -61,16 +63,6 @@ score you receive, but I will not accept additional work in order to improve you
 ## Plagiarism
 
 You should do the coding assignments on your own without copying code from other students or outside sources. If you see a situation where you think it is OK to embed the work of another in your program, then include a note in your source code that identifies the source of the code and send me an email to check whether this is acceptable for the purpose of completing an assignment.
-
-## Getting Help
-
-In addition to attending the optional lab sessions,
-you can also get help in this course from Andrew Brinker (email: brinkera@coyote.csusb.edu).
-Here are the times and places you can meet Andrew. 
-(These times are subject to change.)
-
-* Office Hours: Wednesdays 2-4, JB 540
-* Tutoring Hours: Tuesdays and Thursdays 12-4, either JB 358 or 359 (depending on what's open).
 
 ## Submitting Your Work
 
