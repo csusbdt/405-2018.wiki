@@ -22,9 +22,11 @@ initiated exchange.  However, to be fair, persistent TCP connections also involv
 the two ends to check that the other side is still listening; however, this overhead is
 much smaller than the overhead of client-side polling of the server using HTTP.
 
-In this course, we will not look at Web Sockets.
-However, it is helpful to keep in mind the basic division between the client-side and
-server-side execution environments when you build Web applications.
+Maybe change the following:
+
+> In this course, we will not look at Web Sockets.
+> However, it is helpful to keep in mind the basic division between the client-side and
+> server-side execution environments when you build Web applications.
 
 ## Node.js
 
