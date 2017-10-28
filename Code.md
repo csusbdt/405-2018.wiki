@@ -7,3 +7,15 @@ Using _[the net module](https://nodejs.org/api/net.html)_ implement a simple cha
 * Once member types a message and hits enter then broadcast message to all chatroom members except sender.
 * Inform every chatroom member when any member drops.
 
+## Instructions
+You need to create a single file _server.js_ which can handle all above events.
+
+### Hints
+Take time to study these API methods
+**Server**
+* [CreateServer](https://nodejs.org/api/net.html#net_net_createserver_options_connectionlistener)
+
+**Socket**
+* [Socket Events](https://nodejs.org/api/net.html#net_class_net_socket)
+e.g. data, end etc.
+
