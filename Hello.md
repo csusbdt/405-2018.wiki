@@ -1,26 +1,25 @@
-<h2>Overview</h2>
+## Overview
 
-<p>
 The purpose of this assignment is to start learning about 
-<a href="http://nodejs.org/">Node.js</a>,
-<a href="http://c9.io/">Cloud9</a>
- 
-which is an execution environment for Javascript designed for building network applications such as Web applications. This course will show you how to build Web applications with Node.js using Cloud9 as a platform.
-</p>
+<a href="http://nodejs.org/">Node.js</a> and
+<a href="http://c9.io/">Cloud9</a>.
 
-<h2>Creating Cloud9 Workspace</h2>
+Node.js is a Javascript-based framework for building network applications such as Web applications.
+Cloud9 is an execution environment that supports Web application development using Node.js as well as other frameworks.
+This course will show you how to build Web applications with Node.js using Cloud9 as a platform.
 
-<p>Your instructor will use your email to send you an invitation to join the cse405 team on Cloud9. When you receive this email, follow the link to create a free Cloud9 account (if you don't already have one). Then do the following.
+## Creating Cloud9 Workspace
+
+Your instructor will use your email to send you an invitation to join the cse405 team on Cloud9. When you receive this email, follow the link to create a free Cloud9 account (if you don't already have one). Then do the following.
 
 Create a new workspace within the cse405 team with these options:
 Workspace name: cse405
 * Template: Blank
 * Access: Public
 * Open the new workspace you created.
-* Click Share in the top right corner.
+* Click Share in the top right corner. __FIX__
 
 You will do all your work in this workspace for the remainder of the course.
-</p>
 
 <h2>Assignment folder</h2>
 
@@ -32,10 +31,6 @@ When you are finished with this assignment, this folder should contain the follo
 <ul>
 <li>hello.js</li>
 </ul>
-
-<p>
-Cloud9 has inbuilt support for node.js.
-</p>
 
 <h2>Read</h2>
 
