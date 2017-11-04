@@ -12,7 +12,7 @@ Add email confirmation for new accounts.
 |----------|-------------------------|--------|-------|
 | Jan 11   | [[Course Overview]]     | 0      |       |
 | Jan 14   | Javascript language     | Review as needed. |
-| Jan 14   | [DOM](https://github.com/csusbdt/322-2016/wiki/DOM) | Review as needed. |
+| Jan 14   | [[DOM]] | Review as needed. |
 | Jan 14   | [Ajax](https://github.com/csusbdt/322-2016/wiki/Ajax) | Review as needed. |
 | Jan 14   | [[Cloud9]]              | 20     |       |
 | Jan 16   | [[Hello]]               | 50     |       |
