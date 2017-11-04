@@ -14,7 +14,6 @@ Add email confirmation for new accounts.
 | Jan 14   | Javascript language     | 0      | Review as needed. |
 | Jan 14   | [[DOM]]                 | 0      | Review as needed. |
 | Jan 14   | [[Ajax]]                | 0      | TODOs  Review as needed. |
-| Jan 14   | [[Cloud9]]              | 20     | TODOs |
 | Jan 16   | [[Hello]]               | 50     |       |
 | Jan 18   | [[Code]]                | 125    |       |
 | Jan 21   | [[Assert]]              | 50     |       |
