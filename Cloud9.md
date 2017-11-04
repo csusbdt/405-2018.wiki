@@ -8,9 +8,9 @@ Your instructor will use your email to send you an invitation to join the _csusb
 
 * Create a new workspace outside of the _csusb_ team with these options:
    * Team: _Don't set a team for this workspace._
-   * Workspace name: cse405
-   * Template: Blank
-   * Access: Private
+   * Workspace name: _cse405_
+   * Template: _Blank_
+   * Access: _Private_
 * Open the new workspace you created.
 * Click _Share_ in the top right corner.
 * Under the _Invite People_ box, invite csusbdt with _RW_ access.  Ask your TA for his or her Cloud 9 id and invite him or her.
