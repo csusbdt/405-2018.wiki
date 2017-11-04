@@ -6,7 +6,7 @@ In this course, you will create a single [Cloud9](https://c9.io/) workspace name
 
 Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  The email will have the word _support_ in the subject line.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account. Then do the following.
 
-* Create a new workspace outside of the _csusb_ team with these options:
+* Create a new workspace with the following options:
    * Team: _Don't set a team for this workspace._
    * Workspace name: _cse405_
    * Template: _Blank_
