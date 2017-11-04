@@ -48,16 +48,27 @@ Become familiar with the <a href="http://nodejs.org/documentation/">Nodejs docum
 
 <h2>Create and test your first server</h2>
 
-<p>
 Read <a href="http://nodejs.org/api/synopsis.html">the Synopsis page</a>
 and do the experiment described in it.
-</p>
 
-You should use Cloud 9 environment variables for port number and IP address as follows.
+In your code, you should use the Cloud 9 environmental variables __PORT__ and __IP__ for port number and IP address.
+You can access these variables in code as `process.env.PORT` and `process.env.IP`.
 
-* For port number, use __process.env.PORT__
-* For IP Address, use __process.env.IP__
+To test your code, you can either use the Cloud9 preview function or
+access a running instance of your server through a new browser tab.
+I have found that in many cases it is easier to debug apps by accessing the server through a new browser tab.
+To do this, you need to know the URL to your application,
+which you can get in the terminal window with the following command.
 
-Change the message in hello.js from <em>Hello World</em> 
-to <em>Goodbye World</em> and then test your modifications.
+~~~
+echo $C9_HOSTNAME
+~~~
 
+Copy the url and use in a new browser tab to interact with your Web application.
+
+Change the message in hello.js from _Hello World_ 
+to _Goodbye World_ and then test your modifications.
+
+## Submission
+
+Send the instructor an email with a link to your workspace.  Include your name in the email and the text _Hello Assignment_ in the subject line your email.
