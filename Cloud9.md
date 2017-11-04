@@ -13,7 +13,7 @@ Your instructor will use your email to send you an invitation to join the _csusb
    * Access: _Private_
 * Open the new workspace you created.
 * Click _Share_ in the top right corner.
-* Under the _Invite People_ box, invite csusbdt with _RW_ access.  Ask your TA for his or her Cloud 9 id and invite him or her.
+* Under the _Invite People_ box, invite __csusbdt__ with RW access.  Ask your TA for his or her Cloud 9 id and invite him or her.
 
 You will do all your work in this workspace for the remainder of the course.
 
