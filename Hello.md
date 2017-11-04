@@ -1,30 +1,32 @@
 ## Overview
 
-The purpose of this assignment is to start learning about 
-<a href="http://nodejs.org/">Node.js</a> and
-<a href="http://c9.io/">Cloud9</a>.
-
-Node.js is a Javascript-based framework for building network applications such as Web applications.
-Cloud9 is an execution environment that supports Web application development using Node.js as well as other frameworks.
+<a href="http://nodejs.org/">Node.js</a> is a Javascript-based framework for building network applications such as Web applications.
+<a href="http://c9.io/">Cloud9</a> is an execution environment that supports Web application development using Node.js as well as other frameworks.
 This course will show you how to build Web applications with Node.js using Cloud9 as a platform.
+The purpose of this assignment is to get started with this process by creating a workspace and sharing it with the instructor and teaching assistant.
 
-## Creating Cloud9 Workspace
+## Create workspace
 
-Your instructor will use your email to send you an invitation to join the cse405 team on Cloud9. When you receive this email, follow the link to create a free Cloud9 account (if you don't already have one). Then do the following.
+You will create a single [Cloud9](https://c9.io/) workspace named _cse405_ and use it for all your assignments.
 
-Create a new workspace within the cse405 team with these options:
-Workspace name: cse405
-* Template: Blank
-* Access: Public
+Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  The email will have the word _support_ in the subject line.  When you receive this email, follow the link to create a free Cloud9 account. Then do the following.
+
+* Create a new workspace with the following options:
+   * Team: _Don't set a team for this workspace._
+   * Workspace name: _cse405_
+   * Template: _Blank_
+   * Access: _Private_
 * Open the new workspace you created.
-* Click Share in the top right corner. __FIX__
+* Click _Share_ in the top right corner.
+   * Under the _Invite People_ box, invite __csusbdt__ with RW access.
+   * Ask your TA for his or her Cloud 9 id and invite him or her.
 
 You will do all your work in this workspace for the remainder of the course.
 
 <h2>Assignment folder</h2>
 
 <p>
-Create folder <em>~/cse405/hello</em> to store the results of your work on this assignment.
+In your workspace, create a folder named <em>hello</em> to store the results of your work on this assignment.
 When you are finished with this assignment, this folder should contain the following file.
 </p>
 
@@ -51,11 +53,10 @@ Read <a href="http://nodejs.org/api/synopsis.html">the Synopsis page</a>
 and do the experiment described in it.
 </p>
 
-**You should use Cloud 9 environment variables for port number and IP address**
-* Variable name for Port number is **process.env.PORT**
-* Variable name for IP Address is **process.env.IP**
+You should use Cloud 9 environment variables for port number and IP address as follows.
 
-
+* For port number, use __process.env.PORT__
+* For IP Address, use __process.env.IP__
 
 Change the message in hello.js from <em>Hello World</em> 
 to <em>Goodbye World</em> and then test your modifications.
