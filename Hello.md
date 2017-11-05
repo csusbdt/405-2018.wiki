@@ -40,7 +40,8 @@ to _Goodbye World_ and then test your modifications.
 
 ## Submission
 
-Commit your work into your local repository and push to your remote repository. Include a .gitignore file to keep derived files and other unnecessary files (such as .DS_Store) out of the repository.
+Commit your work into your local repository and push to your remote repository.
+I will check that you have changed the server to say goodbye rather than hello.
 
 Send the instructor an email with your name in the email and the text _Hello Assignment_ in the subject line of your email.
 
