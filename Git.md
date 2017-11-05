@@ -8,11 +8,6 @@ The instructor will evaluate the work you submit through this remote repository.
 The purpose of this assignment is for you to set up Git in your development environment and
 learn how to use it.
 
-You will need to read the [Git documentation]() to learn about what Git is
-and how to use it.  Optionally, you can complete the
-[Try Git Tutorial](https://try.github.io/levels/1/challenges/1)
-or complete other Git tutorials.
-
 ## Install Git
 
 If you are working on a lab computer, git is already installed,
@@ -92,10 +87,9 @@ To disable source control in Xcode, do the following.
 - Select the Source Control tab.
 - Make sure Enable Source Control is unchecked.
 
-## Submit your public key to Github
+## Send your public key to the instructor
 
-If you are using GitHub, then you will need to add your ssh public key to your account
-so that GitHub recognizes your computer when executing clone, push and pull commands.
+Send a copy of the contents of _.ssh/id_rsa.pub_ to the isntructor.
 
 Under OS X and Linux, you can see the contents of the public key file
 by using the cat command as follows.
@@ -117,7 +111,8 @@ The file will look something like the following.
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDymdGr+QUAhvClI/7c8+ulzSxEH783b9tatMlB4ou53YgOTYrsJEN2rLilpgPeM6pxHt3EtD5aVO8boklZmzpwy/eDHSq8Dxzdhv+lxzv8KmRm8wX7vkBgezrQHoBcjWDyiztH/2MoE5uL42yT3goGPBXsbx/rq0QrwUxnzqNMjJ0R2HsWqF5VV/t0G0mJfgZVuCVBokSMmmuKof1KtUk+R0zTlxCMUhc7EMWf39gVXc6+JWJJqthV71VY8mX4y0CSsNa0/ILMIlyUV7kd4OLPi7qwjAlA292tsh+n3McaQAwWIuKJmO6gIq5rAvDsiIXbKQGaoVd4Sb6ABUuMgVo9 turner@turner-retina.home
 ````
 
-Copy this text and paste into the appropriate text entry box in your GitHub account.
+Copy this text and paste into and email that you send to the instructor.
+Include your name in the email.
 
 ## PROBLEM: Agent admitted failure to sign using the key
 
@@ -152,7 +147,7 @@ Use your real name so your instructor can recognize you more easily.
 Run these commands immediately;
 you do not need to wait for your remote repository to be created.
 
-You only need to do the above once (for each computer you work on).
+You only need to do the above once for each computer you work on.
 
 ## Learn Git
 
