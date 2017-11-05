@@ -1,19 +1,17 @@
 ## Overview
 
-These are instructions on how to setup Git to be used from the command line.
+In this course you will maintain your work in a Git repository.
+The instructor will create a remote Git repository for you.
+You will clone this repository and maintain in it your solutions to course assignments.
+The instructor will evaluate the work you submit through this remote repository.
 
-[Git tutorial](https://try.github.io/levels/1/challenges/1)
+The purpose of this assignment is for you to set up Git in your development environment and
+learn how to use it.
 
-## Turn Off Source Control in Xcode
-
-If you are using Xcode, you may need to disable source control 
-so that Xcode doesn't interfere with the repository.
-To disable source control in Xcode, do the following.
-
-- Open Xcode
-- From the menu, select Xcode ... Preferences ...
-- Select the Source Control tab.
-- Make sure Enable Source Control is unchecked.
+You will need to read the [Git documentation]() to learn about what Git is
+and how to use it.  Optionally, you can complete the
+[Try Git Tutorial](https://try.github.io/levels/1/challenges/1)
+or complete other Git tutorials.
 
 ## Install Git
 
@@ -80,6 +78,18 @@ If you are working under Linux, then run
 _ssh-add_ to load your keys into the SSH agent.
 
     ssh-add
+
+
+## If you are working under OS X ...
+
+If you are using Xcode, you may need to disable source control 
+so that Xcode doesn't interfere with the repository.
+To disable source control in Xcode, do the following.
+
+- Open Xcode
+- From the menu, select Xcode ... Preferences ...
+- Select the Source Control tab.
+- Make sure Enable Source Control is unchecked.
 
 ## Submit your public key to Github
 
