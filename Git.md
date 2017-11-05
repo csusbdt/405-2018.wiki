@@ -46,8 +46,8 @@ to generate a public-private key pair, which will also create the
 .ssh folder to contain them.
 __Do NOT enter a passphrase__ for this command;
 just press enter when asked for one (which it does several times).
-Also, _accept the default file name and location_, and
-replace "Your name" with your name.
+Also, _accept the default file name and location_.
+Replace "Your name" with your name.
 
     ssh-keygen -t rsa -C "Your name"
 
@@ -65,8 +65,8 @@ Your private key is stored in the following location.
 You can distribute your public key, but keep your private key secret.
 Other systems will use your public key to create a
 cryptographic challenge that only the holder of the private key can solve.
-This is called asymmetric key encryption and is the foundation for most
-of the secure communication on the Internet.
+This is called asymmetric key encryption and is the foundation for
+secure communication on the Internet.
 
 If you do have a .ssh folder, but it does not contain file id_rsa.pub,
 then you should run the ssh-keygen command given above to generate
@@ -79,6 +79,7 @@ _ssh-add_ to load your keys into the SSH agent.
 
     ssh-add
 
+You normally only need to do this once on your system.
 
 ## If you are working under OS X ...
 
