@@ -4,36 +4,17 @@
 This course will show you how to build Web applications with Node.js.
 The purpose of this assignment is to get started with Node.js and share it with the instructor through a remote git repository.
 
-CONTINUE FROM HERE
+## Create assignment folder
 
-## Create workspace
+From the [[Git]] assignment, you should have cloned a remote Git repository named _cse405_.
+Create a folder in this repository named _hello_ and work within this folder for this assignment.
 
-You will create a single [Cloud9](https://c9.io/) workspace named _cse405_ and use it for all your assignments.
+## Assignment folder
 
-Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  The email will have the word _support_ in the subject line.  When you receive this email, follow the link to create a free Cloud9 account. Then do the following.
-
-* Create a new workspace with the following options:
-   * Team: _Don't set a team for this workspace._
-   * Workspace name: _cse405_
-   * Template: _Blank_
-   * Access: _Private_
-* Open the new workspace you created.
-* Click _Share_ in the top right corner.
-   * Under the _Invite People_ box, invite __csusbdt__ with RW access.
-   * Ask your TA for his or her Cloud 9 id and invite him or her.
-
-You will do all your work in this workspace for the remainder of the course.
-
-<h2>Assignment folder</h2>
-
-<p>
-In your workspace, create a folder named <em>hello</em> to store the results of your work on this assignment.
+In your cse405 repository, create a folder named _hello_ to store the results of your work on this assignment.
 When you are finished with this assignment, this folder should contain the following file.
-</p>
 
-<ul>
-<li>hello.js</li>
-</ul>
+* main.js
 
 <h2>Read</h2>
 
@@ -52,24 +33,15 @@ Become familiar with the <a href="http://nodejs.org/documentation/">Nodejs docum
 Read <a href="http://nodejs.org/api/synopsis.html">the Synopsis page</a>
 and do the experiment described in it.
 
-In your code, you should use the Cloud 9 environmental variables __PORT__ and __IP__ for port number and IP address.
-You can access these variables in code as `process.env.PORT` and `process.env.IP`.
-
-To test your code, you can either use the Cloud9 preview function or
-access a running instance of your server through a new browser tab.
-I have found that in many cases it is easier to debug apps by accessing the server through a new browser tab.
-To do this, you need to know the URL to your application,
-which you can get in the terminal window with the following command.
-
-~~~
-echo $C9_HOSTNAME
-~~~
-
-Copy the url and use in a new browser tab to interact with your Web application.
+To test your code, you can access a running instance of your server through a browser.
 
 Change the message in hello.js from _Hello World_ 
 to _Goodbye World_ and then test your modifications.
 
 ## Submission
 
-Send the instructor an email with a link to your workspace.  Include your name in the email and the text _Hello Assignment_ in the subject line your email.
+Commit your work into your local repository and push to your remote repository. Include a .gitignore file to keep derived files and other unnecessary files (such as .DS_Store) out of the repository.
+
+Send the instructor an email with your name in the email and the text _Hello Assignment_ in the subject line of your email.
+
+
