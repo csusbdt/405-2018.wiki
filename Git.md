@@ -2,6 +2,8 @@
 
 These are instructions on how to setup Git to be used from the command line.
 
+[Git tutorial](https://try.github.io/levels/1/challenges/1)
+
 ## Turn Off Source Control in Xcode
 
 If you are using Xcode, you may need to disable source control 
