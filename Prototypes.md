@@ -128,11 +128,11 @@ The example Screen constructor has two methods that instances inherit: `getDiv` 
 
 Use the above method to simplify the show method as follows.
 
-~~
+~~~
 app.Screen.prototype.show = function() {
   if (app.currentScreen) app.currentScreen.hide();  // revised code
   this.getDiv().style.display = 'block';
   app.currentScreen = this;
 };
-~~
+~~~
 
