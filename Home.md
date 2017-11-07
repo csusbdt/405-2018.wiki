@@ -10,7 +10,7 @@ Add email confirmation for new accounts.
 
 | Deadline |         Activity        | Points | Notes |
 |----------|-------------------------|--------|-------|
-| Jan 11   | [[Course Overview]]     | 0      |       |
+| Jan 11   | [[Course Overview]]     | 0      | TODO  |
 | Jan 14   | [[Git]]                 | 50     |       |
 | Jan 14   | Javascript language     | 0      | Review as needed. |
 | Jan 14   | [[DOM]]                 | 0      | Review as needed. |
