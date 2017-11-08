@@ -94,20 +94,33 @@ To disable source control in Xcode, do the following.
 - Select the Source Control tab.
 - Make sure Enable Source Control is unchecked.
 
-## Configure name and email
 
-Run the following Git commands to set a name and email to be attached to your commits.
+## Configure Git with your name and email
 
-~~~
-git config --global user.name "your real name"
-git config --global user.email "your email"
-~~~
+Before committing your work to your remote repository,
+run the following commands to set your name and email.
+Use your real name so we can recognize you more easily.
 
-Please use your real name so we can identify you more easily.
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
 
-## Create remote repository
+Run these commands immediately;
+you do not need to wait for your remote repository to be created.
 
+You only need to do the above once for each computer you work on.
 
+## Create private remote repository
+
+To create a remote repository, you will need an account with a service provider
+such as GitLab, Bitbucket or GitHub.
+You can not create a private repository with GitHub unless you pay a fee.
+To avoid this fee, you can chose between Bitbucket, GitLab or other service provider
+who allows private repositories for free accounts.
+
+After creating an account,
+follow instructions to create and use a repository for this course.
+
+In the process of registering ...  HERE
 
 ## Send your public key to the instructor
 
@@ -156,20 +169,6 @@ to avoid synchronization problems.
 
 - When you start a work session, pull from your remote repository.
 - When you end a work session, push to your remote repository.
-
-## Configure Git with your name and email
-
-Before committing your work to your remote repository,
-run the following commands to set your name and email.
-Use your real name so your instructor can recognize you more easily.
-
-    git config --global user.name "Your Name"
-    git config --global user.email you@example.com
-
-Run these commands immediately;
-you do not need to wait for your remote repository to be created.
-
-You only need to do the above once for each computer you work on.
 
 ## Learn Git
 
