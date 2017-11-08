@@ -79,7 +79,6 @@ With the ajax function defined above, you can do something like the following to
 <script src="ajax.js"></script>
 
 <script>
-/* global ajax */
 var container = document.getElementById('container');
 ajax('ajax-data.json', null, function(resp) {
     container.appendChild(document.createTextNode(resp.msg));
