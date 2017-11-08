@@ -196,3 +196,23 @@ or the [Git book](http://git-scm.com/book).
 
 Also, I found that [Chapter 9 on Git Internals](http://git-scm.com/book/en/Git-Internals)
 provides essential concepts and details needed to fully understand Git.
+
+## How to submit this assignment
+
+In your repository, you should maintain a separate folder for each assignment.
+For this assignment, name this folder __git__ and put a text file in it that 
+includes the phrase "Hello, World!"  Name the file README.txt.
+
+Add and commit your changes to your local repository and then push changes to your remote repository.
+
+Send an email to the instructor and teaching assistant with __405 Git Assignment__ in the subject line.
+In the email, include your name and the clone command needed to retrieve your remote repository.
+Here is an example of what a Git clone command looks like:
+
+~~~
+git clone git@gitlab.com:csusbdt/405.git
+~~~
+
+The above command creates a folder named _405_ and populates it with project files
+that match your last commit.  Also in the _405_ folder will be a subfolder named _.git_,
+which contains a local version of the repository.
