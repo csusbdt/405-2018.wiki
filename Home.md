@@ -21,8 +21,8 @@ Add email confirmation for new accounts.
 | Jan 30   | [[Callbacks]]           | 80     |       |
 | Feb  3   | [[Events]]              | 80     |       |
 | Jan 14   | [[DOM]]                 | 0      | Review as needed. |
-| Jan 14   | [[Ajax]]                | 0      | TODOs to fix<br>  Review as needed. |
-| Feb 15   | [[JSON]]                | 80     | Add server-side Nodejs code |
+| Jan 14   | [[Ajax]]                | 0      | replace php with node |
+| Feb 15   | [[JSON]]                | 80     | Add server-side node code |
 | Feb 17   | [[Curl]]                | 20     |       |
 | Feb 24   | [[Static]]              |  80    |       |
 | Mar  2   | [[SQL]]                 | 100    |       |
