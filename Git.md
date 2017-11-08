@@ -1,8 +1,3 @@
-# TODO
-
-* Provide id for gitLab, github and bitbucket.
-* Have students create folder and push.
-
 ## Overview
 
 In this course you will maintain your work in a remote Git repository
