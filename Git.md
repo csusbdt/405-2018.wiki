@@ -94,7 +94,18 @@ To disable source control in Xcode, do the following.
 - Select the Source Control tab.
 - Make sure Enable Source Control is unchecked.
 
+## Configure name and email
 
+Run the following Git commands to set a name and email to be attached to your commits.
+
+~~~
+git config --global user.name "your real name"
+git config --global user.email "your email"
+~~~
+
+Please use your real name so we can identify you more easily.
+
+## Create remote repository
 
 
 
