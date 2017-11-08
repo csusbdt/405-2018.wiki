@@ -16,12 +16,10 @@ This lets your remote repository serve as a backup of your work.
 It also allows you to easily work from multiple computers by synchronizing 
 your local repositories with your remote repository.
 
-
 ## Install Git
 
-If you are working on a lab computer, git is already installed,
-so there is nothing to install
-(but you will need to configure as explained below.
+If you are working on a lab computer, git is already installed
+but you will need to configure as explained below.
 
 To install Git on Mac OS X and Windows, download the Git installer
 from [the Git website](http://git-scm.com/) and install.
@@ -95,6 +93,10 @@ To disable source control in Xcode, do the following.
 - From the menu, select Xcode ... Preferences ...
 - Select the Source Control tab.
 - Make sure Enable Source Control is unchecked.
+
+
+
+
 
 ## Send your public key to the instructor
 
