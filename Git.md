@@ -126,17 +126,20 @@ To create a remote repository, you will need an account with a service provider
 such as GitLab, Bitbucket or GitHub.
 You can not create a private repository with GitHub unless you pay a fee.
 To avoid this fee, you can chose between Bitbucket, GitLab or other service provider
-who allows private repositories for free accounts.
+with free accounts.
+
+> __Idea:__ setup a Git server on a Raspberry Pi in your home
+and configure your router to channel port 22 connects to it.
 
 After creating an account,
 follow instructions to create and use a repository for this course.
 
 ## Configure Git service provider with your public key
 
-You need to attach your .ssh public key to your account with the Git service provider.
+You need to associate your ssh public key to your account with the Git service provider.
 The service provider will use this public key to authenticate you 
 when you issue Git commands that interact with the remote repository.
-The public key can be found in _.ssh/id_rsa.pub_.
+The public key can be found in _~/.ssh/id_rsa.pub_.
 
 Under OS X and Linux, you can see the contents of the public key file
 by using the cat command as follows.
@@ -171,7 +174,7 @@ ssh-add to load your keys into the SSH agent.
 ## Multiple computers
 
 If you want to interact with git from more than one machine,
-you need to give your instructor the public key for each computer
+you need to associate with your account the ssh public keys key for each computer
 you plan to work from.
 
 If you use multiple computers,
@@ -185,13 +188,11 @@ to avoid synchronization problems.
 
 In addition to setting up Git on your system,
 you will also need to learn how to use it.
-While you are waiting for your instructor to create your repository,
-you should complete the
-[TryGit](http://try.github.io/levels/1/challenges/1) tutorial.
-After this, familiarize yourself with
-[the documentation for Git](http://git-scm.com/doc)
-and [the Git book](http://git-scm.com/book).
-After reading a few chapters of the Git book, carefully read 
-[Chapter 9 on Git Internals](http://git-scm.com/book/en/Git-Internals).
-The Git Internals chapter provides essential concepts
-and details needed to fully understand Git.
+You can either go through a tutorial or read the 
+[documentation for Git](http://git-scm.com/doc)
+or the [Git book](http://git-scm.com/book).
+
+[TryGit](http://try.github.io/levels/1/challenges/1) is an example of a free Git tutorial.
+
+Also, I found that [Chapter 9 on Git Internals](http://git-scm.com/book/en/Git-Internals)
+provides essential concepts and details needed to fully understand Git.
