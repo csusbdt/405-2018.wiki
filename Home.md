@@ -13,8 +13,6 @@ Add email confirmation for new accounts.
 | Jan 11   | [[Course Overview]]     | 0      | TODO  |
 | Jan 14   | [[Git]]                 | 50     |       |
 | Jan 14   | Javascript language     | 0      | Review as needed. |
-| Jan 14   | [[DOM]]                 | 0      | Review as needed. |
-| Jan 14   | [[Ajax]]                | 0      | TODOs to fix<br>  Review as needed. |
 | Jan 16   | [[Hello]]               | 50     |       |
 | Jan 18   | [[Assert]]              | 50     |       |
 | Jan 21   | [[Code]]                | 125    | Move this      |
@@ -22,7 +20,8 @@ Add email confirmation for new accounts.
 | Jan 27   | [[Scope]]               | 80     |       |
 | Jan 30   | [[Callbacks]]           | 80     |       |
 | Feb  3   | [[Events]]              | 80     |       |
-| Feb 12   | [[Ajax]]                | 80     |       |
+| Jan 14   | [[DOM]]                 | 0      | Review as needed. |
+| Jan 14   | [[Ajax]]                | 0      | TODOs to fix<br>  Review as needed. |
 | Feb 15   | [[JSON]]                | 80     |       |
 | Feb 17   | [[Curl]]                | 20     |       |
 | Feb 24   | [[Static]]              |  80    |       |
