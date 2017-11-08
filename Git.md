@@ -1,40 +1,21 @@
 ## Overview
 
-In this course you will maintain your work in a Git repository.
-The instructor will create a remote Git repository for you.
-You will clone this repository and maintain your course assignments in it.
-The instructor will evaluate the work you submit through this remote repository.
-
-The purpose of this assignment is for you to set up Git in your development environment and
-learn how to use it.
-
-In order for your instructor to set up a private remote repository for you,
-you need to send to your instructor the public key that your Git client
-program uses when connecting to remote hosts.
-After you send this, your instructor will create an empty
-remote repository for you to clone.
-
-Your instructor will also send you a username to
-connect to this repository.
-After you receive the username, you will be able
-to clone the remote repository and use this to submit your work.
-
-The command you will use to clone your repository will
-look something like the following, with _username_
-replaced by the username your instructor emails to you.
-
-    git clone username@web2.ias.csusb.edu:201.git
+In this course you will maintain your work in a remote Git repository
+that the instructor and teaching assistant (TA) can access but is otherwise private.
+The instructor or TA will evaluate the work you submit through this remote repository.
+The purpose of this assignment is to get started with this process.
 
 Each time you complete an assignment,
-you should commit your work into a local repository
-and then push changes to the remote repository.
+you should commit your work into a local repository,
+push changes to the remote repository, then send an email to the instructor and TA
+with the URL of your remote repository.
 
-You can also push changes to your source code at any point
-prior to completion of your work.
-This lets your remote repository serve as a backup
-of your work.  It also allows you to easily work from
-multiple computers by synchronizing your local repositories with
-your remote repository.
+In addition to pushing changes into your remote repository at the end of an assignment,
+you can also push changes at any point prior to completion of your work.
+This lets your remote repository serve as a backup of your work.
+It also allows you to easily work from multiple computers by synchronizing 
+your local repositories with your remote repository.
+
 
 ## Install Git
 
