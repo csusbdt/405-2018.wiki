@@ -17,7 +17,7 @@ Add email confirmation for new accounts.
 | Jan 14   | [[Ajax]]                | 0      | TODOs to fix<br>  Review as needed. |
 | Jan 16   | [[Hello]]               | 50     |       |
 | Jan 18   | [[Assert]]              | 50     |       |
-| Jan 21   | [[Code]]                | 125    |       |
+| Jan 21   | [[Code]]                | 125    | Move this      |
 | Jan 24   | [[Prototypes]]          | 100    |       |
 | Jan 27   | [[Scope]]               | 80     |       |
 | Jan 30   | [[Callbacks]]           | 80     |       |
