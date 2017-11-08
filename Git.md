@@ -120,11 +120,12 @@ who allows private repositories for free accounts.
 After creating an account,
 follow instructions to create and use a repository for this course.
 
-In the process of registering ...  HERE
+## Configure Git service provider with your public key
 
-## Send your public key to the instructor
-
-Send a copy of the contents of _.ssh/id_rsa.pub_ to the isntructor.
+You need to attach your .ssh public key to your account with the Git service provider.
+The service provider will use this public key to authenticate you 
+when you issue Git commands that interact with the remote repository.
+The public key can be found in _.ssh/id_rsa.pub_.
 
 Under OS X and Linux, you can see the contents of the public key file
 by using the cat command as follows.
@@ -146,8 +147,7 @@ The file will look something like the following.
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDymdGr+QUAhvClI/7c8+ulzSxEH783b9tatMlB4ou53YgOTYrsJEN2rLilpgPeM6pxHt3EtD5aVO8boklZmzpwy/eDHSq8Dxzdhv+lxzv8KmRm8wX7vkBgezrQHoBcjWDyiztH/2MoE5uL42yT3goGPBXsbx/rq0QrwUxnzqNMjJ0R2HsWqF5VV/t0G0mJfgZVuCVBokSMmmuKof1KtUk+R0zTlxCMUhc7EMWf39gVXc6+JWJJqthV71VY8mX4y0CSsNa0/ILMIlyUV7kd4OLPi7qwjAlA292tsh+n3McaQAwWIuKJmO6gIq5rAvDsiIXbKQGaoVd4Sb6ABUuMgVo9 turner@turner-retina.home
 ````
 
-Copy your public key and paste it into and email that you send to the instructor.
-Include your name in the email.
+Use your service provider's website to associate your public key with your account.
 
 ## PROBLEM: Agent admitted failure to sign using the key
 
