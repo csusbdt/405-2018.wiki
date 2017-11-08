@@ -24,10 +24,12 @@ your local repositories with your remote repository.
 ## Install Git
 
 If you are working on a lab computer, git is already installed
-but you will need to configure as explained below.
+but you will need to configure it as explained below.
 
 To install Git on Mac OS X and Windows, download the Git installer
 from [the Git website](http://git-scm.com/) and install.
+To install Git on Linux, use your package manager or whatever
+process you prefer to install Git.
 
 > __IMPORTANT: if you are working under Windows, then you should run 
 the commands described in this document using the Git Bash shell
@@ -37,10 +39,15 @@ Under OS X and Linux, you should run git commands in a normal terminal window.
 
 ## Find or generate an SSH public-private key pair
 
+Git uses ssh to authenticate and encrypt interactions with the remote repository.
+For this reason, you may need to do some configuration in order to get git working correctly
+in your environment.
+
 Look in your home folder for a hidden folder named _.ssh._
 Make sure that the tool you are using displays hidden folders.
 Under OS X and Linux, the following command will show the contents
 of your home directory including the hidden files and folders.
+This command will also work in Git Bash on Windows.
 
     ls -a ~
 
@@ -79,7 +86,7 @@ If you do have a .ssh folder, but it does not contain file id_rsa.pub,
 then you should run the ssh-keygen command given above to generate
 a public-private key pair.
 
-## If you are working under Linux ...
+__If you are working under Linux ...__
 
 If you are working under Linux, then run
 _ssh-add_ to load your keys into the SSH agent.
@@ -88,7 +95,7 @@ _ssh-add_ to load your keys into the SSH agent.
 
 You normally only need to do this once on your system.
 
-## If you are working under OS X ...
+__If you are working under OS X ...__
 
 If you are using Xcode, you may need to disable source control 
 so that Xcode doesn't interfere with the repository.
@@ -98,7 +105,6 @@ To disable source control in Xcode, do the following.
 - From the menu, select Xcode ... Preferences ...
 - Select the Source Control tab.
 - Make sure Enable Source Control is unchecked.
-
 
 ## Configure Git with your name and email
 
