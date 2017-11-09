@@ -46,18 +46,17 @@ Host: csusb.edu
 
 ~~~
 
-Make sure each header line is terminated by a character return, line feed sequence 
+Make sure each header line is terminated by a carriage return, line feed sequence 
 (byte values 13 and 10, respectively).
 
 After sending this message, print the response message that you receive from the remote host.
 
-
-## Exercise 2
+## Node.js server
 
 Copy example.js from the [[Hello]] assignment and name it _server.js_ in the tcp folder.
 
-Write a program named _localhost_client.js_ that connects to a socket on the localhost,
-submits the following HTTP request message and then prints the response message that it receives from the server.
+Write a program named _localhost_client.js_ that connects to a running instance of example.js, 
+submits the following HTTP request message, and then displays the response message that it receives.
 
 ~~~
 GET / HTTP/1.1
@@ -65,3 +64,9 @@ Host: localhost
 
 ~~~
 
+## HTTP server
+
+Implement the SET_MESSAGE/GET_MESSAGE system of tcp-responder.js and tcp-requester.js 
+but use the HTTP protocol to do this.
+This means you need to include HTTP headers with each message.
+Name the files _http_server.js_ and _http_client.js_.
