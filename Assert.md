@@ -1,22 +1,22 @@
-The purpose of this assignment is to improve your understanding of type coercion in Javascript and the assert module in Nodejs.
+The purpose of this assignment is to improve your understanding of type coercion in Javascript and the assert module in Node.js.
 
 [A good source of information about Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) is available through the Mozilla Developer Network.  [Truthy and Falsy: When All is Not Equal in JavaScript](http://www.sitepoint.com/javascript-truthy-falsy/) is a short article the describing some quirky properties in Javascript related to testing for equality.  You should consult with these and other sources of information about Javascript when you do this and other assignments in this course.
 
-Javascript typically runs inside a browser. Inside this runtime environment, programs can access functionality defined as part of the Javascript language and additional functionality provided by the browser. For example, _Error_ is a constructor function that is part of the Javascript language, however _XMLHttpRequest_ is a constructor function that is not part of the language but provided by the application programming interface (API) of browsers.
+Javascript typically runs inside a browser. Inside this runtime environment, programs can access functionality defined as part of the Javascript language and additional functionality provided by the browser. For example, `Error` is a constructor function that is part of the Javascript language, however `XMLHttpRequest` is a constructor function that is not part of the language but provided by the application programming interface (API) of browsers.
 
-Similar to browsers, Node.js is an execution environment for programs written in Javascript. However, it offers an API that is different than the one offered by browsers.
+Similar to browsers, Node.js is an execution environment for programs written in Javascript. However, it offers an API that is different from the one offered by browsers.
 
 The additional functionality of Node.js supports the construction of command line programs in general and servers in particular. Some of this functionality is provided through names in global or module scope. Read [Globals](http://nodejs.org/api/globals.html) for more information.
 
-In Javascript, objects in global scope are attributes of a global object. In browsers, a reference to the global object is obtained through the name _window_; in Node.js, it is accessed through the name _global_.
+In Javascript, objects in global scope are attributes of a global object. In browsers, a reference to the global object is obtained through the name `window`; in Node.js, it is accessed through the name `global`.
 
 Outside of global scope, much of the additional functionality provided by Node.js can be accessed through predefined modules. Modules are just Javascript objects, but you might want to think of them as static classes, singleton classes, packages, or namespaces from other languages.
 
-When you write Node.js programs, you will organize your code into modules. The module with a program's entry point is provided on the command line when you run Node.js. For example, suppose you have a file named main.js in the current directory; then you run this as a module with the following command.
+When you write Node.js programs, you will organize your code into modules. The module with a program's entry point is provided on the command line when you run Node.js. For example, suppose you have a file named main.js in the current directory.  You run this as a module with the following command.
 
     node main
 
-When programs get big, you need to divide the code into separate modules. When one module needs to access the state or functionality of another module, you use a Node.js global function named _require_ to obtain a reference to it. As an example, suppose your program is divided into 2 files main.js and util.js. Inside the main module you can get a reference to the util module as follows.
+When programs get big, you need to divide the code into separate modules. When one module needs to access the state or functionality of another module, you use a Node.js global function named `require` to obtain a reference to it. As an example, suppose your program is divided into 2 files main.js and util.js. Inside the main module you can get a reference to the util module as follows.
 
     var util = require('./util');
 
@@ -67,18 +67,18 @@ We can simplify the last line of the above code with the knowledge that != is th
 
 The following table contains pairs of expressions that you should investigate for type-coerced equality (== and !=) and strict equality (=== and !==). In the table LHS is left-hand side and RHS is right-hand side of the equality operator.
 
-| LHS | RHS |
-|-----|-----|
-| 0 | false |
-| 1 | true |
-| 3 | true |
-| 0 | null |
-| 0 | undefined |
-| 0 | "" |
-| 0 | '0' |
-| 0 | 'false' |
-| 3 | '3' |
-| true | 'true' |
+|  LHS |   RHS   |
+|------|---------|
+| 0    | false   |
+| 1    | true    |
+| 3    | true    |
+| 0    | null    |
+| 0    | undefined |
+| 0    | ""      |
+| 0    | '0'     |
+| 0    | 'false' |
+| 3    | '3'     |
+| true | 'true'  |
 | false | 'false' |
 | null | false |
 | null | undefined |
@@ -137,4 +137,4 @@ Define a function named _divide_ that takes two arguments x and y.  Have the fun
 
 Commit your work into your local repository and push to your remote repository.
 
-Send the instructor an email with your name in the email and the text _Assert Assignment_ in the subject line of your email.
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _Assert Assignment_ in the subject line of this email.
