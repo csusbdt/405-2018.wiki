@@ -1,15 +1,15 @@
-Plan:
+## Announcements
 
-Copy material from https://github.com/csusbdt/405-2015/wiki
+* This course is under construction. 
+* Contact D. Turner if you want to get an early start completing course assignments over Winter break.
 
-Convert to use Cloud9.
+* Material for this course is based on [405 from 2015](https://github.com/csusbdt/405-2015/wiki).
+* TODO: Add email confirmation for new accounts.
 
-Drop React and Heroku.
-
-Add email confirmation for new accounts.
 
 | Deadline |         Activity        | Points |          Notes          |
 |----------|-------------------------|--------|-------------------------|
+| Jan 11   | [[Syllabus]]            | 0      |                         |
 | Jan 11   | [[Course Overview]]     | 0      |                         |
 | Jan 14   | [[Git]]                 | 50     |                         |
 | Jan 14   | [[Javascript]]          | 0      | Review as needed.       |
