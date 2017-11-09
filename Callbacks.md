@@ -194,3 +194,9 @@ as they arrive and pass the accumulated data to the callback after the entire re
 
 Rework the util module so it works correctly with the
 test code provided above.  Do not change the test code provided.
+
+## Submission
+
+Commit your work into your local repository and push to your remote repository.
+
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _Callbacks Assignment_ in the subject line of this email.
