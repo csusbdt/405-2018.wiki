@@ -1,3 +1,6 @@
+## UNDER CONSTRUCTION
+
+
 ## Overview
 
 The purpose of this assignment is to become more familiar with TCP sockets
@@ -16,6 +19,21 @@ When you are done the assignment, this folder should contain the following files
 
 * TCP
 * HTTP
+
+## Create a tcp-based chat system
+
+First, create tcp-chat-server.js and tcp-chat-client.js.
+Students learn about tcp this way.
+
+## Implement a simple request-response protocol over TCP
+
+Second, create tcp-responder.js and tcp-requester.js to show a
+system built on a request-response protocol.
+The client sends a single request, prints the response and terminates;
+the server continues running.
+Add a command SET_MESSAGE that the client sends to the server to set the message that the server
+sends to connecting clients.
+Add another command GET_MESSAGE.
 
 ## Exercise 1
 
