@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 The purpose of this assignment is to understand scoping in Javascript and Node.js. You will also learn how to access environmental variables in a Node.js program.
 
@@ -303,3 +303,9 @@ Rewrite the following modules to follow the pattern presented in the assert assi
 * closure-scope-3.js
 
 These programs should simply print _All tests passed_ when they run. Use strict equality === in your assert statements.
+
+## Submission
+
+Commit your work into your local repository and push to your remote repository.
+
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _Scope Assignment_ in the subject line of this email.
