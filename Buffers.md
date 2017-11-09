@@ -6,7 +6,7 @@ To better understand this assignment, you should read [the Node.js documentation
 
 ## Assignment folder
 
-Create a directory named _buf_ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
+Create a directory named _buffers_ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
 
 * main.js
 * root.js
@@ -112,3 +112,9 @@ To guard against this possibility, use the following to determine and store the 
 * [Recorded presentation on the Buffers Assignment](http://youtu.be/bYPekNC3Fig)
 * Note: After I made the video, I adjusted __replyNotFound__ in these instructions to include exception catching.
 * After I made the video, I added the above note on contentLength.  You should use the computed contentLength in your code.
+
+## Submission
+
+Commit your work into your local repository and push to your remote repository.
+
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _Buffers Assignment_ in the subject line of this email.
