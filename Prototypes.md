@@ -136,3 +136,8 @@ app.Screen.prototype.show = function() {
 };
 ~~~
 
+## Submission
+
+Commit your work into your local repository and push to your remote repository.
+
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _Prototypes Assignment_ in the subject line of this email.
