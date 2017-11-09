@@ -2,40 +2,31 @@
 
 <a href="http://nodejs.org/">Node.js</a> is a Javascript-based framework for building network applications such as Web applications. 
 This course will show you how to build Web applications with Node.js.
-The purpose of this assignment is to get started with Node.js and share it with the instructor through a remote git repository.
-
-## Create assignment folder
-
-From the [[Git]] assignment, you should have cloned a remote Git repository named _cse405_.
-Create a folder in this repository named _hello_ and work within this folder for this assignment.
+The purpose of this assignment is to get started with Node.js.
 
 ## Assignment folder
 
-In your cse405 repository, create a folder named _hello_ to store the results of your work on this assignment.
+In your, create a folder named _hello_ to store the results of your work on this assignment.
 When you are finished with this assignment, this folder should contain the following file.
 
-* main.js
+* example.js
 
-<h2>Read</h2>
+## Read
 
-<p>
-Read <a href="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol">Wikipedia's entry on HTTP</a>. 
-</p>
+Read [Wikipedia's entry on HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). 
 
 > Having a thorough knowledge of HTTP is essential for most software developers and system administrators.
 
-<p>
-Become familiar with the <a href="http://nodejs.org/documentation/">Nodejs documentation</a>.
-</p>
+Become familiar with the [Nodejs documentation}(http://nodejs.org/documentation/).
 
-<h2>Create and test your first server</h2>
+## Create and test your first server
 
-Read <a href="http://nodejs.org/api/synopsis.html">the Synopsis page</a>
+Read [the Synopsis page](http://nodejs.org/api/synopsis.html)
 and do the experiment described in it.
 
-To test your code, you can access a running instance of your server through a browser.
+To test your code, you should access a running instance of your server through a browser.
 
-Change the message in hello.js from _Hello World_ 
+Change the message in example.js from _Hello World_ 
 to _Goodbye World_ and then test your modifications.
 
 ## Submission
@@ -43,6 +34,5 @@ to _Goodbye World_ and then test your modifications.
 Commit your work into your local repository and push to your remote repository.
 I will check that you have changed the server to say goodbye rather than hello.
 
-Send the instructor an email with your name in the email and the text _Hello Assignment_ in the subject line of your email.
-
-
+Send the instructor and TA an email with your name and the URL of your remote repository.
+Put the text _Hello Assignment_ in the subject line of this email.
