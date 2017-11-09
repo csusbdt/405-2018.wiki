@@ -21,7 +21,7 @@
 | Feb  3   | [[Events]]              | 80     |                         |
 | Feb  9   | [[Buffers]]             | 80     |                         |
 | Feb 12   | [[File]]                | 80     |                         |
-| Feb 13   | [[Curl]]                | 80     | Replace with Node code  |
+| Feb 13   | [[Curl]]                | 80     | Replace with Node code that uses TCP sockets |
 | Feb 24   | [[Static]]              |  80    |                         |
 | Jan 14   | [[DOM]]                 | 0      | Review as needed.       |
 | Jan 14   | [[Ajax]]                | 0      | replace php with node   |
