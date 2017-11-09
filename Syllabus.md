@@ -1,31 +1,16 @@
-| | |
-|--------|-----|
-| Course | CSE 405 Server Programming |
-| School | CSUSB |
-| Quarter | Winter 2017 |
-| Prerequisites | CSE 322 or or knowledge of Web programming |
+|                |                            |
+|----------------|----------------------------|
+| Course         | CSE 405 Server Programming |
+| School         | CSUSB |
+| Quarter        | Winter 2017 |
+| Prerequisites  | CSE 322 or or knowledge of Web programming |
 | Class meetings | 100% online: no on-campus meetings |
-| Textbook | Various readings available for free on the Web |
-| Instructor | Dr. David Turner |
-| Email | dturner@csusb.edu |
-| Office hours | TBA |
+| Textbook       | Various readings available for free on the Web |
+| Instructor     | Dr. David Turner |
+| Email          | dturner@csusb.edu |
+| Office hours   | TBA |
 | Lab Instructor | TBA |
 | Course website | <a href="http://github.com/csusbdt/405-2018/wiki">http://github.com/csusbdt/405-2018/wiki</a> |
-
-
-<dl class="dl-horizontal">
-  <dt>Course</dt>          <dd>CSE 405 Server Programming</dd>
-  <dt>School</dt>          <dd>CSUSB</dd>
-  <dt>Quarter</dt>         <dd>Winter 2017</dd>
-  <dt>Prerequisites</dt>   <dd>CSE 322 or or knowledge of Web programming</dd>
-  <dt>Class meetings</dt>  <dd>100% online: no on-campus meetings</dd>
-  <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
-  <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
-  <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
-  <dt>Office hours</dt>    <dd>Mon 1:00 - 4:00, Thurs 3:00 - 4:00, JB 307b</dd>
-  <dt>Lab Instructor</dt>  <dd>TBA</dd>
-  <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2018/wiki">http://github.com/csusbdt/405-2018/wiki</a><dd>
-</dl>
 
 ## Course Format
 
