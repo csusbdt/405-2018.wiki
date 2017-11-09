@@ -1,3 +1,4 @@
+| | |
 |--------|-----|
 | Course | CSE 405 Server Programming |
 | School | CSUSB |
