@@ -2,7 +2,7 @@
 
 Web applications are distributed systems that are minimally comprised of
 browser and server components that communicate using the Hypertext Transport Protocol (HTTP).
-In this communication, a Web browser initiates a Transmission Control Protocol (TCP) connection
+In this communication, a Web browser establishes a Transmission Control Protocol (TCP) connection
 with the server and then uses HTTP to retrieve the client-side application files,
 which include HTML, CSS, Javascript, images and possibly other media files.
 It uses these files to construct a user interface referred to as a Web page.
@@ -14,15 +14,13 @@ it needs to wait for the client to request it.
 This client-server design complicates Web applications when new information on the server
 side is created after the Web page has been loaded.
 Traditionally, such new data is retrieved by having the client repeatedly send
-messages to check for it, which is a practice wasteful of network resources.
-To fix this problem, browsers have recently been adding support for _Web Sockets_,
+messages to check for it, which wastes network resources.
+To fix this problem, browsers have recently added support for _Web Sockets_,
 which provide Web applications with access to persistent, two-way TCP connections
 that enable server-side components to push data to the client side without waiting for a client
 initiated exchange.  However, to be fair, persistent TCP connections also involve some polling between
-the two ends to check that the other side is still listening; however, this overhead is
-much smaller than the overhead of client-side polling of the server using HTTP.
-
-Maybe change the following:
+the two ends to check that the other side is still listening; however, this overhead is 
+smaller than the overhead of client-side polling of the server using HTTP.
 
 > In this course, we will not look at Web Sockets.
 > However, it is helpful to keep in mind the basic division between the client-side and
@@ -38,7 +36,7 @@ I chose Node.js for the following reasons:
 * Students can focus on learning one language for client and server programming: Javascript.
 * Learning Javascript on the server side will help students improve their understanding of
   Javascript on the client side.
-* It allows for exercises that expose students to relatively low-level details,
+* Node.js allows for exercises that expose students to relatively low-level details,
   such as HTTP headers, character encodings, and compression.
 
 An important idea to keep in mind when working with Node.js 
@@ -54,7 +52,7 @@ You submit work by pushing this assignment folder into your remote Git repositor
 and then sending me an email to let me know you are submitting the assignment.
 
 I will keep track of your progress in this course with a 
-__GRADE SHEET__,
+[grade sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQdWLHk8sVzF3irm5yC1NOdslz_BItPDVtEIwPIKEVeoyrNeS2Lnil90siU1evxYaVACrP9_tqBZfAA/pubhtml?gid=1&single=true),
 which you can check to see your progress.
 
 After you submit work on an assignment for evaluation, I am willing to discuss with you the reasons for the
