@@ -12,7 +12,7 @@ Add email confirmation for new accounts.
 |----------|-------------------------|--------|-------|
 | Jan 11   | [[Course Overview]]     | 0      | TODO  |
 | Jan 14   | [[Git]]                 | 50     |       |
-| Jan 14   | Javascript language     | 0      | Review as needed. |
+| Jan 14   | [[Javascript]]          | 0      | Review as needed. |
 | Jan 16   | [[Hello]]               | 50     |       |
 | Jan 18   | [[Assert]]              | 50     |       |
 | Jan 24   | [[Prototypes]]          | 100    |       |
