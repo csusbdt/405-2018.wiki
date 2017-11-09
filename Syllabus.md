@@ -34,7 +34,9 @@ The techniques that you learn in this course for building Web applications can b
 ## Learning Objectives
 
 * Learn to use ajax and DOM manipulation to create single-page Web apps.
-* Learn to develop server-side logic in PHP.
+* Master the Javascript language.
+* Understand how the Hypertext Transport Protocol (HTTP) works.
+* Learn to develop server-side logic in Node.js.
 * Learn to use a relational database for server-side persistence.
 * Learn how to use client-side libraries to improve application usability.
 
@@ -77,14 +79,11 @@ Keep in mind that tabs display differently in different viewing and editing tool
 
 ## How to submit work
 
-In general, each assignment in the course will correspond to a folder in your Cloud9 workspace.
-You submit work by sending me an email to let me know you are submitting the assignment.
+In general, each assignment in the course will correspond to a folder in your git repository. 
+You submit work by pushing this assignment folder into your remote Git repository 
+and then sending me an email to let me and the course TA know you are submitting the assignment. 
 After you submit work on an assignment for evaluation, I am willing to discuss with you the reasons for the
 score you receive, but I will not accept additional work in order to improve your score on the assignment.
-
-## Late Assignment policy
-
-All late assignments (with the exception of the first assignment) will receive a 7 percent deduction from the final score for each day that is it late. 
 
 ## Plagiarism
 
