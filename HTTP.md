@@ -35,10 +35,10 @@ Add a command SET_MESSAGE that the client sends to the server to set the message
 sends to connecting clients.
 Add another command GET_MESSAGE.
 
-## Exercise 1
+## HTTP client
 
-Write a program named _google_client.js_ that makes a TCP connection to port 80 of the host at _csusb.edu_.
-After establishing a connection, the program sends the following message and then disconnects.
+Write a program named _csusb_client.js_ that makes a TCP connection to port 80 of the host at _csusb.edu_.
+After establishing a connection, the program sends the following message and displays the response message.
 
 ~~~
 GET / HTTP/1.1
