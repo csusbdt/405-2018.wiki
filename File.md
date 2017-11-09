@@ -14,13 +14,13 @@ Create a directory named _file_ for the work you do for this assignment. At the 
 
 ## Step 1
 
-This assignment builds on the work you did for the buffers assignment. For this reason, start by creating a folder named file and then copy the contents of the _buf_ folder into it.
+This assignment builds on the work you did for the buffers assignment. For this reason, start by creating a folder named file and then copy the contents of the buffers folder into it.
 
-Verify that the code you copied into the buf folder runs.
+Verify that the code you copied into the files folder runs.
 
 ## Step 2
 
-Create a file named app.html and add some simple HTML to it. You will write code that reads the contents of this file when the server starts and returns this data to browsers that request the resource associated with the root path /.
+Create a file named _app.html_ and add some simple HTML to it. You will write code that reads the contents of this file when the server starts and returns this data to browsers that request the resource associated with the root path /.
 
 Our strategy will be to read the file app.html into a buffer when the server starts, and return the contents of the buffer for each request sent by browsers the root path /. This procedure is more efficient than reading the file from the file system for each request; however, it requires us to restart the server to test changes to the file.
 
@@ -77,3 +77,10 @@ Run and test with a browser.
 ## Video
 
 * [Recorded presentation on the File Assignment](http://youtu.be/HSHULg201YM)
+
+## Submission
+
+Commit your work into your local repository and push to your remote repository.
+
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _File Assignment_ in the subject line of this email.
+
