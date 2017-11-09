@@ -6,7 +6,7 @@ Events in server-side Node.js are different than events in client-side Web pages
 
 ## Assignment folder
 
-Create a directory named event in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
+Create a directory named _event_ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
 
 * test_instanceof.js
 * test_domain.js
@@ -163,3 +163,9 @@ Run test_domain.js and verify that the server toggles between returning a normal
 ## Refactor
 
 In main.js, simplify handleRequest by moving the 404 response code into a function named replyNotFound. Use the implementation of replyError as a model.
+
+## Submission
+
+Commit your work into your local repository and push to your remote repository.
+
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _Events Assignment_ in the subject line of this email.
