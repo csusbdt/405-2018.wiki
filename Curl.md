@@ -4,7 +4,7 @@ The purpose of this assignment is to learn how to use the curl command line tool
 
 ## Assignment folder
 
-Create a directory named curl for the work you do for this assignment. At the end of the assignment, this folder will contain the following files.
+Create a directory named curl for the work you do for this assignment. At the end of the assignment, this folder will contain the following file.
 
 * README.md
 
