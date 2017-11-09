@@ -1,6 +1,3 @@
-## UNDER CONSTRUCTION
-
-
 ## Overview
 
 The purpose of this assignment is to become more familiar with TCP sockets
