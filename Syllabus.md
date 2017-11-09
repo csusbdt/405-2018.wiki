@@ -1,3 +1,16 @@
+| Course | CSE 405 Server Programming |
+| School | CSUSB |
+| Quarter | Winter 2017 |
+| Prerequisites | CSE 322 or or knowledge of Web programming |
+| Class meetings | 100% online: no on-campus meetings |
+| Textbook | Various readings available for free on the Web |
+| Instructor | Dr. David Turner |
+| Email | dturner@csusb.edu |
+| Office hours | TBA |
+| Lab Instructor | TBA |
+| Course website | <a href="http://github.com/csusbdt/405-2018/wiki">http://github.com/csusbdt/405-2018/wiki</a> |
+
+
 <dl class="dl-horizontal">
   <dt>Course</dt>          <dd>CSE 405 Server Programming</dd>
   <dt>School</dt>          <dd>CSUSB</dd>
