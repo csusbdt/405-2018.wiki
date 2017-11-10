@@ -92,7 +92,7 @@ server.on('request', function (req, res) {
 });
 ~~~~
 
-The definition of the function that was formerly named _requestListener_ is passed directly as an argument to the `on` function without assigning a name to it.
+The definition of the function that was formerly named _requestListener_ is passed directly as an argument to the _on_ function without assigning a name to it.
 
 Modify your code so that your request handler is passed into the _on_ function as an anonymous function.
 
