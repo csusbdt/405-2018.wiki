@@ -22,7 +22,7 @@
 | Feb  3   | [[Events]]              | 80     |                         |
 | Feb  9   | [[Buffers]]             | 80     |                         |
 | Feb 12   | [[File]]                | 80     |                         |
-| Feb 24   | [[Static]]              |  80    |                         |
+| Feb 24   | [[Static]]              | 80     | Fix.                    |
 | Jan 14   | [[DOM]]                 | 0      | Review as needed.       |
 | Jan 14   | [[Ajax]]                | 0      | replace php with node   |
 | Feb 15   | [[JSON]]                | 80     | Add server-side code    |
