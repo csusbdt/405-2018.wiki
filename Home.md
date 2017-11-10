@@ -14,7 +14,7 @@
 | Jan 14   | [[Git]]                 | 50     |                         |
 | Jan 14   | [[Javascript]]          |        |                         |
 | Jan 16   | [[Hello]]               | 50     |                         |
-| Jan 16   | [[HTTP]]                | 50     |  needs work             |
+| Jan 16   | [[HTTP]]                | 50     | needs work; maybe move  |
 | Jan 18   | [[Assert]]              | 50     |                         |
 | Jan 24   | [[Prototypes]]          | 100    |                         |
 | Jan 27   | [[Scope]]               | 80     |                         |
