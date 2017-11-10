@@ -36,7 +36,7 @@ function requestListener(req, res) {
 server.on('request', requestListener);
 ~~~~
 
-The first argument in the on function is the name of an event and the second argument is a reference to a function that is called when the event occurs. In our case, the event we listen for is called _request_, which occurs when a browser makes a TCP connection to the port the server is listening to and sends an HTTP request message.
+The first argument in the `on` function is the name of an event and the second argument is a reference to a function that is called when the event occurs. In our case, the event we listen for is called _request_, which occurs when a browser makes a TCP connection to the port the server is listening to and sends an HTTP request message.
 
 The request event listener function takes 2 arguments: a request object _req_ and a response object _res_. The request object is used to read the HTTP message data sent by the browser to the server and the response object is used to construct an HTTP response message to send from the server to the browser.
 
@@ -44,9 +44,9 @@ There is one more thing we need to do to get a running server: tell the server t
 
     server.listen(5000);
 
-Assemble the above code snippets into a complete server. Place the code in a file named main.js. You do not need to include the assertion that _server_ is an instance of _EventEmitter_. Run the code and go to [[http://localhost:5000]] with a browser to test.
+Assemble the above code snippets into a complete server. Place the code in a file named main.js. Omit the assertion that _server_ is an instance of _EventEmitter_. Run the code and go to [[http://localhost:5000]] with a browser to test.
 
-Your browser may send 2 requests, one for / and the other for /favicon.ico. The favicon file is used by browsers as a graphical icon to represent the site, and it is probably important for a commercial website. However, to keep our examples simple, we will ignore these requests in this course.
+Your browser may send 2 requests, one for `/` and the other for `/favicon.ico`. Browsers use the favicon image as a graphical icon to represent the site.  This is important for a commercial website; but to keep our examples simple, we will ignore these requests.
 
 Replace your request handling function with the following code.
 
