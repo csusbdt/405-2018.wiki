@@ -4,7 +4,7 @@ This purpose of this assignment is to show how to use the Node Package Manager (
 
 ## Assignment Folder
 
-Create folder ~/405/static to store the files you create for this assignment.  Note that you will also indirectly create folder ~/405/node_modules as a result of running npm as explained below.
+In your Git repository, create a folder named static to hold the results of your work on this assignment. Note that you will also indirectly create folder _node_modules_ as a result of running npm as explained below.
 
 The static folder will contain the following files and folder when you have completed this assignment.
 
@@ -12,7 +12,7 @@ The static folder will contain the following files and folder when you have comp
 * message.js
 * static (a folder)
 
-The static folder will contain the following files.
+The static subfolder will contain the following files.
 
 * index.html
 * image.png
@@ -75,3 +75,9 @@ and not with path _/static/image.png_ even though image.png is stored in the fol
 ## Lecture Video
 
 * [Recorded presentation on this assignment](http://youtu.be/MNqkEZQ1a5Q)
+
+## Submission
+
+Commit your work into your local repository and push to your remote repository.
+
+Send the instructor and TA an email with your name and the URL of your remote repository. Put the text _Static Assignment_ in the subject line of this email.
