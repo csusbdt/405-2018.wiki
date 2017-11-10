@@ -9,7 +9,6 @@ Events in server-side Node.js are different than events in client-side Web pages
 Create a directory named _events_ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
 
 * test_instanceof.js
-* test_domain.js
 * main.js
 
 ## EventEmitter
