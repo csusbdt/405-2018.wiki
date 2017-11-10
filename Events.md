@@ -71,7 +71,7 @@ Note that the default status code that Node.js will return is 200. That's the re
 
 ## Anonymous functions
 
-In Javascript, functions are objects and are commonly treated as such, especially in the form of callback functions where they are passed in as arguments.
+In Javascript, functions are objects and are commonly treated as such, especially in the form of callback functions passed into other functions as arguments.
 
 When you read documentation and look at code samples, you will also commonly see unnamed functions used directly in code where they are defined. Because they are defined without a name, they are called anonymous functions.
 
@@ -92,7 +92,7 @@ server.on('request', function (req, res) {
 });
 ~~~~
 
-The definition of the function that was formerly named requestListener is passed directly as an argument to the on function without the need of assigning a name to it.
+The definition of the function that was formerly named _requestListener_ is passed directly as an argument to the `on` function without assigning a name to it.
 
 Modify your code so that your request handler is passed into the _on_ function as an anonymous function.
 
