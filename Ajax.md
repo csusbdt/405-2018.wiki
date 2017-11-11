@@ -21,9 +21,10 @@ In the following 4 videos, I walk through the examples given below, which explai
 
 ## Instructions
 
-In your _cse322_ workspace, create a folder named _ajax_.  Place all the work you do for this assignment in this folder.
+Create a folder in your repository named _ajax_. 
+Place all the work you do for this assignment in this folder.
 
-Create some data in the JSON format.  Place the following in a file named _ajax-data.json_.  Later on, we will retrieve this data and add it to a Web page using Javascript.
+Create a file named _ajax-data.json_ with the following content.
 
 ~~~
 {
@@ -31,7 +32,9 @@ Create some data in the JSON format.  Place the following in a file named _ajax-
 }
 ~~~
 
-Create a file named _ajax.js_ with the following implementation of a function named _ajax_.  This file defines a function named _ajax_, which we can reuse within a Web application.
+The file ajax-data.json holds data in the JSON format to be inserted into a Web page.
+
+Create a file named _ajax.js_ with the following implementation of a function named _ajax_.
 
 ~~~
 // ajax.js
@@ -87,11 +90,17 @@ ajax('ajax-data.json', null, function(resp) {
 </script>
 ~~~
 
-Start the Apache Web server and test that the Web page displays "Hello."  Change the message data to say _goodbye_ and then reload the Web page to see the effect: the Web page should now say "Goodbye."
+Start the Apache Web server and test that the Web page displays _Hello_.
+Change the message data to say _goodbye_ and then reload the Web page to see the effect; 
+the Web page should now say "Goodbye."
 
-The next step is understand how to process data on the server side.  For this purpose, we will create a PHP script.
+The next step is to understand how to process data on the server side.
+For this purpose, we will create a Node.js program.
 
-Create _msg.php_ with the following contents.
+Create _msg.js_ with the following contents.
+
+HERE
+
 
 ~~~
 <?php 
