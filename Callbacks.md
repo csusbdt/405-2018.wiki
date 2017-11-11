@@ -21,7 +21,9 @@ fileInputStream.readNextByte(f)
 
 Mainstream environments such as PHP, ASP.NET, and Java Servlets use blocking I/O. In these environments, request handlers run in separate threads to handle requests in parallel. If the threads need to access common data, then synchronization techniques are needed.
 
-Node.js provides a single-threaded environment with a non-blocking API. This means that thread synchronization is not needed but callback functions need to be passed into API calls that perform I/O or other long-running activities.
+Node.js provides a single-threaded environment with a non-blocking API. 
+This means that thread synchronization is not needed, which simplifies the code.
+However, callback functions need to be passed into API calls that perform long-running activities such as I/O operations.
 
 The purpose of this assignment is to better understand how callbacks are used in Javascript.
 
