@@ -16,12 +16,12 @@
 | Jan 16   | [[Hello]]               | 50     |                         |
 | Jan 16   | [[HTTP]]                | 50     | needs work; maybe move  |
 | Jan 18   | [[Assert]]              | 50     |                         |
+| Jan 14   | [[DOM]]                 | 0      | Review as needed.       |
 | Jan 24   | [[Prototypes]]          | 100    |                         |
 | Jan 27   | [[Scope]]               | 80     |                         |
 | Jan 30   | [[Callbacks]]           | 80     |                         |
 | Feb  3   | [[Events]]              | 80     |                         |
 | Feb 24   | [[Static]]              | 80     | Fix.                    |
-| Jan 14   | [[DOM]]                 | 0      | Review as needed.       |
 | Jan 14   | [[Ajax]]                | 0      | replace php with node   |
 | Feb 15   | [[JSON]]                | 80     | Add server-side code    |
 | Mar  2   | [[SQL]]                 | 100    |                         |
